@@ -1,0 +1,27 @@
+body{
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.card{
+    display: flex;
+    /* border: 2px solid black; */
+    margin-left: auto;
+    margin-right: auto;
+    width: min-content;
+    padding: 5px 10px;
+    padding-right: 20px;
+    border-radius: 4px;
+    background-color: #58848e;
+    color: #EEEEEE;
+    border-bottom: 10px solid #C9CED4;
+    text-align: center;
+
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Horizontal, Vertical, Blur, Color */
+}
+.pic{
+    width: 150px;
+    padding: 5px;
+    margin-right: 4px;
+    border-radius: 50%;
+
+}
